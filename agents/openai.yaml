@@ -1,0 +1,7 @@
+interface:
+  display_name: "Miaoxiang Song Creator"
+  short_description: "Create original songs in Miaoxiang professional mode"
+  default_prompt: "Use $create-douyin-music to create an original song from current popular music trends and submit it in Miaoxiang professional mode."
+
+policy:
+  allow_implicit_invocation: true
